@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="&#8592; Back"
+            android:textColor="@color/black"
+            android:textSize="16sp"
+            android:padding="8dp"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Withdraw Cash"
+            android:textColor="@color/black"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp" />
+
+        <TextView
+            android:id="@+id/tvAvailableBalance"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Available: KES 0"
+            android:textColor="@color/gray_mid"
+            android:layout_marginBottom="24dp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:layout_marginBottom="16dp">
+
+            <Button android:id="@+id/btnQuick500" android:layout_width="0dp" android:layout_height="52dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp" android:text="KES 500"
+                android:background="@drawable/bg_input_field" android:textColor="@color/black" />
+            <Button android:id="@+id/btnQuick1000" android:layout_width="0dp" android:layout_height="52dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp" android:text="KES 1,000"
+                android:background="@drawable/bg_input_field" android:textColor="@color/black" />
+            <Button android:id="@+id/btnQuick2000" android:layout_width="0dp" android:layout_height="52dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp" android:text="KES 2,000"
+                android:background="@drawable/bg_input_field" android:textColor="@color/black" />
+            <Button android:id="@+id/btnQuick5000" android:layout_width="0dp" android:layout_height="52dp"
+                android:layout_columnWeight="1" android:layout_margin="4dp" android:text="KES 5,000"
+                android:background="@drawable/bg_input_field" android:textColor="@color/black" />
+        </GridLayout>
+
+        <EditText
+            android:id="@+id/etAmount"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_input_field"
+            android:hint="Or enter custom amount"
+            android:inputType="numberDecimal"
+            android:textColor="@color/black"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/tvWithdrawError"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/red_accent"
+            android:textSize="13sp"
+            android:layout_marginBottom="12dp"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/btnConfirmWithdraw"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="WITHDRAW"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_button_red" />
+
+    </LinearLayout>
+</ScrollView>
